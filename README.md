@@ -54,7 +54,7 @@ The model has learned the structure of a play (speaker names, line breaks, verse
 
 ```bash
 git clone https://github.com/Eenapatisumanth/minigpt-from-scratch.git
-cd minigpt-from-scratch/minigpt-from-scratch
+cd minigpt-from-scratch
 
 pip install -r requirements.txt
 python scripts/download_data.py                       # Tiny Shakespeare, ~1 MB
